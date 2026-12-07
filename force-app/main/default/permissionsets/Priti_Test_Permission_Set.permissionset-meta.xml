@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Priti_Test_Permission_Set</label>
+    <hasActivationRequired>true</hasActivationRequired>
     <description>Promotion conflict retest. Version: Gopuwar</description>
     <fieldPermissions>
         <editable>false</editable>
         <field>Account.test_1_2_3__c</field>
         <readable>true</readable>
     </fieldPermissions>
-    <hasActivationRequired>true</hasActivationRequired>
-    <label>Priti_Test_Permission_Set</label>
     <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
