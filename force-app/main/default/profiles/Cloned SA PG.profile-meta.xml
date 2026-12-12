@@ -2,7 +2,7 @@
 <Profile xmlns="http://soap.sforce.com/2006/04/metadata"
       xmlns:n1="http://www.w3.org/2001/XMLSchema-instance">
     <agentAccesses>
-        <agentName>Priti_Agent_from_studio</agentName>
+        <agentName>Priti_Agent_from_studio_Test</agentName>
         <enabled>true</enabled>
     </agentAccesses>
     <custom>true</custom>
