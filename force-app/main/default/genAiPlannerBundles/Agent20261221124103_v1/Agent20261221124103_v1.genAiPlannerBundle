@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Internal employee assistant</description>
+    <localTopicLinks>
+        <genAiPluginName>off_topic_16jbm000003qtoH</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>topic_selector_16jbm000003qtoH</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>off_topic_16jbm000003qtoH</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handle general or off-topic questions</description>
+        <developerName>off_topic_16jbm000003qtoH</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI assistant.</description>
+            <developerName>instruction0_179bm000005grjO</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179bm000005grjO</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>off_topic</localDeveloperName>
+        <masterLabel>Off Topic</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>topic_selector_16jbm000003qtoH</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Welcome the user and route requests</description>
+        <developerName>topic_selector_16jbm000003qtoH</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI assistant.</description>
+            <developerName>instruction0_179bm000005grjN</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179bm000005grjN</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>topic_selector</localDeveloperName>
+        <masterLabel>Topic Selector</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <masterLabel>Agent20261221124103</masterLabel>
+    <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+</GenAiPlannerBundle>
