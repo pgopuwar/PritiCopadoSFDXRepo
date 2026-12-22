@@ -1,0 +1,32 @@
+system:
+    instructions: "You are an AI assistant."
+    messages:
+        welcome: "Hi, how can I help you?"
+        error: "Sorry, something went wrong."
+
+config:
+    developer_name: "Agent20261222120522zuvh"
+    agent_label: "Agent20261222120522zuvh"
+    description: "Internal employee assistant"
+    agent_type: "AgentforceEmployeeAgent"
+
+language:
+    default_locale: "en_US"
+    additional_locales: ""
+    all_additional_locales: False
+
+start_agent topic_selector:
+    label: "Topic Selector"
+    description: "Welcome the user and route requests"
+    reasoning:
+        instructions: ->
+            | Select the subagent that best matches the user's message.
+        actions:
+            go_to_off_topic: @utils.transition to @subagent.off_topic
+
+subagent off_topic:
+    label: "Off Topic"
+    description: "Handle general or off-topic questions"
+    reasoning:
+        instructions: ->
+            | Politely ask the user how you can help with supported topics.
